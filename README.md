@@ -1,6 +1,5 @@
 
-💰 FlowFund - Personal Budgeting Application
-Android Development
+💰 FlowFund - Personal Budgeting Application - Android Development
 
 ---
 
